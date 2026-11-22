@@ -1,0 +1,26 @@
+{
+    "version": "1.1.0",
+    "description": "Wallpapers that line up across monitors of different sizes, resolutions and orientations, placed in real millimetres.",
+    "homepage": "https://protagonistlabs.app/spanwyse/",
+    "license": "MIT",
+    "url": "https://github.com/limburatorul/spanwyse/releases/download/v1.1.0/Spanwyse.exe",
+    "hash": "198d52176e1c932822ab1ee3d0dbf465d732997aca1fbb255572461f5daf7f7b",
+    "bin": "Spanwyse.exe",
+    "shortcuts": [
+        [
+            "Spanwyse.exe",
+            "Spanwyse"
+        ]
+    ],
+    "pre_install": "if (!(Test-Path \"$persist_dir\\spanwyse.json\")) { Set-Content \"$dir\\spanwyse.json\" '{}' -Encoding ascii }",
+    "persist": [
+        "spanwyse.json",
+        "thumbs",
+        "applied",
+        "daily"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/limburatorul/spanwyse/releases/download/v$version/Spanwyse.exe"
+    }
+}
