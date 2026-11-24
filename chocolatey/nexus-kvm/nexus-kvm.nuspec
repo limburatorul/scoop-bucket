@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>nexus-kvm</id>
+    <version>0.7.0</version>
+    <title>Nexus KVM</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/nexus/</projectUrl>
+    <iconUrl>https://protagonistlabs.app/icons/nexus.png</iconUrl>
+    <licenseUrl>https://github.com/limburatorul/nexus/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/nexus</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/nexus-kvm</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/nexus/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/nexus/releases/tag/v0.7.0</releaseNotes>
+    <tags>kvm mouse-sharing keyboard-sharing multiple-computers clipboard-sharing synergy-alternative open-source windows foss</tags>
+    <summary>One keyboard, mouse and sound for the PCs on your network, clipboard included.</summary>
+    <description>Nexus shares one keyboard, one mouse and the sound between the PCs on your network.
+
+Push the pointer off the edge of your screen and it carries on on the PC beside it. Your keyboard goes with it, what you copied follows, and that PC's sound plays on your speakers. Up to four PCs are arranged around this one on a map, the way they stand on your desk.
+
+Screens of any size line up: leave a 4K screen 60% of the way down and you arrive 60% of the way down a 1080p one. Edges wait for a little push before they cross, corners never cross, and crossing waits while a mouse button is held. A switch key, a jump key for each PC, and Ctrl+Alt+Pause always bring input home.
+
+Copied text and images cross with you. Copy files or folders, cross, press Ctrl+V: they land in a dated folder under Nexus Received on the desktop. Sleeping PCs wake with Wake-on-LAN.
+
+Nexus finds the other PCs on your network by itself; all you type is one shared password. Every link is encrypted with it, and PCs reach each other directly, on port 24800: nothing goes through a server.
+
+One small installer for Windows XP SP3 up to 11. No account, no cloud, no telemetry. GPL-3.0.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>uproot</id>
+    <version>1.0.7</version>
+    <title>Uproot</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/uproot/</projectUrl>
+    <iconUrl>https://protagonistlabs.app/icons/uproot.png</iconUrl>
+    <licenseUrl>https://github.com/limburatorul/uproot/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/uproot</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/uproot</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/uproot/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/uproot/releases/tag/v1.0.7</releaseNotes>
+    <tags>uninstaller uninstall-programs remove-apps leftovers registry store-apps windows-11 open-source windows foss</tags>
+    <summary>Free uninstaller: every app listed at once, several removed, leftovers shown.</summary>
+    <description>Uproot is a free, open-source uninstaller for Windows 10 and 11.
+
+Windows' own Installed apps page sizes each app by opening every one of its files, so on a PC with a few large apps its search can take ten seconds. Uproot reads the same lists, the registry's Uninstall entries and your Store packages, and shows them at once; sizes are measured in the background from the folders' listings, Store apps' data included.
+
+Tick several apps and Uproot runs each one's own uninstaller in turn, waiting until it has really finished, even the uninstallers that hand off to a copy of themselves. Afterwards it shows the folders and registry keys named after the app, in the places apps keep things, that nothing still installed uses. You choose what goes: folders go to the Recycle Bin, keys are saved to a .reg file first.
+
+Entries whose uninstaller is gone (a deleted folder, a drive that's no longer there) are marked by why and can be deleted from the registry.
+
+An installer or a portable .exe; both ask for administrator rights. No account, no telemetry. MIT licence.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
