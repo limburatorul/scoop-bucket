@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>net-labs-home</id>
+    <version>1.9.3</version>
+    <title>Net Labs Home</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/netlabs-home/</projectUrl>
+    <licenseUrl>https://github.com/limburatorul/netlabs-home/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/netlabs-home</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/net-labs-home</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/netlabs-home/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/netlabs-home/releases/tag/v1.9.3</releaseNotes>
+    <tags>dns-filter ad-blocker home-network parental-control pi-hole-alternative adguard-home-alternative open-source windows foss</tags>
+    <summary>Free DNS filter for the home network: ads, trackers and services blocked by name</summary>
+    <description>Net Labs Home is a free, open-source DNS filter for every device at home. It is the DNS filter of Net Labs, the network monitor and firewall for one PC, made into a server for the house.
+
+Put it on a machine that is always on, point the router at it, and run it from one page. Ads, trackers and the services you choose get no answer, on phones, TVs, consoles and a guest's laptop, with nothing installed on any of them.
+
+Blocked services: 67 services in eight groups (YouTube, TikTok, Roblox, Discord, Netflix, betting sites and more), each a switch. Profiles for Kids, Guests or one device, with blocked services, hours and safe search of their own; half an hour more lifts a profile's blocks for a while; a daily time limit per service; seven categories blocked as a whole. A child's device can ask for a blocked site, and you answer on the Dashboard. A new device, a request and the week's numbers can be sent to your phone.
+
+For Debian, Ubuntu, Mint, Fedora, Arch and CachyOS on 64-bit x86 or ARM (a Raspberry Pi 3 or newer), Docker, Windows 10 and later, and macOS. The page is in eleven languages. Free under the GPL-3.0; no account, no telemetry, nothing sent to us.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

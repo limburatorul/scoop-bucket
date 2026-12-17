@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>display-labs</id>
+    <version>1.1.1</version>
+    <title>Display Labs</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/displaylabs/</projectUrl>
+    <iconUrl>https://protagonistlabs.app/icons/displaylabs.png</iconUrl>
+    <licenseUrl>https://github.com/limburatorul/display-labs/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/display-labs</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/display-labs</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/display-labs/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/display-labs/releases/tag/v1.1.1</releaseNotes>
+    <tags>multi-monitor windows-moved-after-game restore-window-positions resolution-change dual-monitor span-wallpaper open-source windows foss</tags>
+    <summary>Puts each window back on its monitor after a full-screen game changes resolution</summary>
+    <description>Display Labs is a free, open-source tool for Windows 11 and 10 with more than one monitor.
+
+When a game switches the main monitor to a lower resolution, the desktop shrinks and Windows moves every window that no longer fits, usually onto another monitor. When the game quits and the resolution comes back, Windows does not move them back. Display Labs does. Windows moves the windows during the resolution change itself, before any program hears of it, so Display Labs reads every window with a taskbar button once a second while the displays are normal, and stops the moment they differ. Two seconds after the displays are back, it puts each window back without bringing it to the front, then checks again a moment later.
+
+Its window lists every window it remembered and whether it was put back, was already in place, was closed or could not be moved, with a log of what happened. Put windows back now does it by hand; Use the displays as they are now as normal tells it you changed your monitors for good. It sits in the notification area and can start with Windows.
+
+Spanwyse, which comes with it, lays wallpapers out in real millimetres, so one picture lines up across monitors of different sizes.
+
+MIT licence, source on GitHub. No account, no telemetry, no paid tier; it updates only when you say so.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

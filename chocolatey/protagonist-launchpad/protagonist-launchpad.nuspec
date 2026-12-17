@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>protagonist-launchpad</id>
+    <version>1.2.15</version>
+    <title>Launchpad</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/launchpad/</projectUrl>
+    <iconUrl>https://protagonistlabs.app/icons/launchpad.png</iconUrl>
+    <licenseUrl>https://github.com/limburatorul/launchpad/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/launchpad</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/protagonist-launchpad</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/launchpad/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/launchpad/releases/tag/v1.2.15</releaseNotes>
+    <tags>software-updater app-updater install-updates sha-256 protagonist-labs open-source windows foss</tags>
+    <summary>Every Protagonist Labs app in one window, updated behind one permission prompt.</summary>
+    <description>Launchpad is a free, open-source Windows app for the Protagonist Labs apps. Each of them updates itself; Launchpad shows in one place which ones you have, which are behind and which you have never tried, without changing any of them.
+
+Installed apps are shown with their icon and the version you are on; an app with an update gets a card with old and new version, and a banner sums them up with one button for the lot. The apps you do not have are listed faded, with Install for the free ones and Try free for the 14-day trials.
+
+It starts with Windows in the notification area and looks for new versions 30 seconds after it starts, then every 6 hours. Downloads are made as you and checked against the SHA-256 published with them; one elevated Launchpad then runs the whole batch behind a single permission prompt, copying each file into a folder only administrators can write to and hashing it again as it copies. Only that verified copy runs.
+
+Its notices are drawn in its own look, never take the focus and never show over a game.
+
+MIT licence, source on GitHub. No account, no telemetry, no paid tier.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

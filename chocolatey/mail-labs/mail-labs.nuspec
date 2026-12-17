@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>mail-labs</id>
+    <version>0.17.0</version>
+    <title>Mail Labs</title>
+    <authors>Protagonist Labs</authors>
+    <owners>protagonistlabs</owners>
+    <projectUrl>https://protagonistlabs.app/maillabs/</projectUrl>
+    <iconUrl>https://protagonistlabs.app/icons/maillabs.png</iconUrl>
+    <licenseUrl>https://github.com/limburatorul/mail-labs/blob/HEAD/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/limburatorul/mail-labs</projectSourceUrl>
+    <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/mail-labs</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/limburatorul/mail-labs/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/limburatorul/mail-labs/releases/tag/v0.17.0</releaseNotes>
+    <tags>email-client mail-client thunderbird-alternative imap openpgp caldav windows linux open-source windows foss</tags>
+    <summary>Free mail client with undo send, snooze, a Screener and OpenPGP. No account.</summary>
+    <description>Mail Labs is a free, open-source email client for Windows 10 and 11 and Linux.
+
+It reads IMAP (with IDLE, so new mail shows within seconds) and POP3, and sends over SMTP, for several accounts in one unified inbox. Everything is cached on your PC, so the list opens at once and scrolls smoothly with 100,000 messages, and mail you have read stays readable offline. Search covers every folder and ignores accents.
+
+Sending: undo send, send later, a reminder if nobody replies, templates, and several From identities per account. Inbox: snooze, pin, one-click unsubscribe, a Screener that holds mail from new senders until you allow them, a Senders list to archive, delete or block a sender's mail in one go, an Attachments list, saved searches, filters like Thunderbird's and an adaptive spam filter.
+
+Safety: remote images stay off until you allow them, tracking pixels stay blocked even then, and warnings about look-alike domains, failed SPF/DKIM/DMARC and misleading links are worked out on your PC.
+
+OpenPGP with Autocrypt, contacts and a month calendar with CalDAV and CardDAV sync. Imports accounts, mail, filters, address books and spam training from Thunderbird.
+
+No account and no telemetry. 11 languages. MIT licence.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

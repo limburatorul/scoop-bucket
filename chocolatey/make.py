@@ -27,6 +27,11 @@ APPS = {
     'glaze': ('glaze-player', '-portable.exe', 'portable'),
     'spacescan': ('spacescan', '-setup.exe', 'inno'),
     'backuplabs': ('backup-labs', '-setup.exe', 'inno'),
+    'maillabs': ('mail-labs', '-setup.exe', 'inno'),
+    'disklabs': ('disk-labs', '-setup.exe', 'inno'),
+    'displaylabs': ('display-labs', '-setup.exe', 'inno'),
+    'netlabs-home': ('net-labs-home', '-windows-x64-setup.exe', 'inno'),
+    'launchpad': ('protagonist-launchpad', '-setup.exe', 'inno'),
 }
 
 

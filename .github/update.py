@@ -23,6 +23,11 @@ APPS = [
     ('glaze', 'glaze-player', '-portable.exe', None, 'ProtagonistLabs.Glaze'),
     ('spacescan', 'spacescan', '-setup.exe', None, 'ProtagonistLabs.SpaceScan'),
     ('backup-labs', 'backup-labs', '-setup.exe', None, 'ProtagonistLabs.BackupLabs'),
+    ('mail-labs', 'mail-labs', '-setup.exe', None, None),
+    ('disk-labs', 'disk-labs', '-setup.exe', None, None),
+    ('display-labs', 'display-labs', '-setup.exe', None, None),
+    ('netlabs-home', 'net-labs-home', '-windows-x64-setup.exe', None, None),
+    ('launchpad', 'protagonist-launchpad', '-setup.exe', None, None),
 ]
 failed = []
 
@@ -52,9 +57,8 @@ def choco(cid, suffix, rel, ver):
     have = re.search(r'<version>(.*?)</version>', open(nuspec, encoding='utf-8').read()).group(1)
     if vkey(have) >= vkey(ver):
         return
+    # Without the secret, choco uses the key saved on the machine (choco apikey), as on the publisher's PC.
     key = os.environ.get('CHOCO_API_KEY')
-    if not key:
-        raise RuntimeError('CHOCO_API_KEY is not set')
     url, sha = asset(rel, suffix)
     assert sha, f'{cid}: no digest for {url}'
     sub(nuspec, r'<version>.*?</version>', f'<version>{ver}</version>')
@@ -65,7 +69,7 @@ def choco(cid, suffix, rel, ver):
     try:
         subprocess.run(['choco', 'pack', nuspec, '--out', 'out'], check=True)
         subprocess.run(['choco', 'push', f'out/{cid}.{ver}.nupkg', '--source', 'https://push.chocolatey.org/',
-                        '--api-key', key], check=True)
+                        *(['--api-key', key] if key else [])], check=True)
     except Exception:
         subprocess.run(['git', 'checkout', '--', f'chocolatey/{cid}'], check=True)  # not committed, so retried tomorrow
         raise
@@ -111,7 +115,7 @@ def scoop(name, rel, ver):
 for repo, cid, suffix, scoop_name, wid in APPS:
     rel = gh(f'repos/limburatorul/{repo}/releases/latest')
     ver = rel['tag_name'].lstrip('v')
-    for channel, run in (('chocolatey', lambda: choco(cid, suffix, rel, ver)), ('winget', lambda: winget(wid, ver)),
+    for channel, run in (('chocolatey', lambda: choco(cid, suffix, rel, ver)), ('winget', lambda: wid and winget(wid, ver)),
                          ('scoop', lambda: scoop_name and scoop(scoop_name, rel, ver))):
         try:
             run()
