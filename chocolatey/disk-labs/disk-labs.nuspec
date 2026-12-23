@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>disk-labs</id>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <title>Disk Labs</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -13,7 +13,7 @@
     <projectSourceUrl>https://github.com/limburatorul/disk-labs</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/disk-labs</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/disk-labs/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/disk-labs/releases/tag/v1.0.0</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/disk-labs/releases/tag/v1.0.1</releaseNotes>
     <tags>partition-manager resize-partition shrink-partition clone-disk disk-image vhd smart gpt mbr open-source windows foss</tags>
     <summary>Free partition manager: shrink, move and clone partitions, back up and restore.</summary>
     <description>Disk Labs is a free, open-source partition manager for Windows 10 and later. It was made because the tools that do these jobs well put shrinking, moving or cloning behind a paywall.

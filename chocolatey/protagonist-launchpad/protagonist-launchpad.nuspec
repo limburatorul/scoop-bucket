@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>protagonist-launchpad</id>
-    <version>1.2.15</version>
+    <version>1.2.18</version>
     <title>Launchpad</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -13,7 +13,7 @@
     <projectSourceUrl>https://github.com/limburatorul/launchpad</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/protagonist-launchpad</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/launchpad/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/launchpad/releases/tag/v1.2.15</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/launchpad/releases/tag/v1.2.18</releaseNotes>
     <tags>software-updater app-updater install-updates sha-256 protagonist-labs open-source windows foss</tags>
     <summary>Every Protagonist Labs app in one window, updated behind one permission prompt.</summary>
     <description>Launchpad is a free, open-source Windows app for the Protagonist Labs apps. Each of them updates itself; Launchpad shows in one place which ones you have, which are behind and which you have never tried, without changing any of them.

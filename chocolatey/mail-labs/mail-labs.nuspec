@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>mail-labs</id>
-    <version>0.17.0</version>
+    <version>0.20.3</version>
     <title>Mail Labs</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -13,7 +13,7 @@
     <projectSourceUrl>https://github.com/limburatorul/mail-labs</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/mail-labs</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/mail-labs/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/mail-labs/releases/tag/v0.17.0</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/mail-labs/releases/tag/v0.20.3</releaseNotes>
     <tags>email-client mail-client thunderbird-alternative imap openpgp caldav windows linux open-source windows foss</tags>
     <summary>Free mail client with undo send, snooze, a Screener and OpenPGP. No account.</summary>
     <description>Mail Labs is a free, open-source email client for Windows 10 and 11 and Linux.

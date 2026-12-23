@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>display-labs</id>
-    <version>1.1.1</version>
+    <version>1.1.2</version>
     <title>Display Labs</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -13,7 +13,7 @@
     <projectSourceUrl>https://github.com/limburatorul/display-labs</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/display-labs</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/display-labs/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/display-labs/releases/tag/v1.1.1</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/display-labs/releases/tag/v1.1.2</releaseNotes>
     <tags>multi-monitor windows-moved-after-game restore-window-positions resolution-change dual-monitor span-wallpaper open-source windows foss</tags>
     <summary>Puts each window back on its monitor after a full-screen game changes resolution</summary>
     <description>Display Labs is a free, open-source tool for Windows 11 and 10 with more than one monitor.

@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>net-labs-home</id>
-    <version>1.9.3</version>
+    <version>1.9.6</version>
     <title>Net Labs Home</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -12,7 +12,7 @@
     <projectSourceUrl>https://github.com/limburatorul/netlabs-home</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/net-labs-home</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/netlabs-home/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/netlabs-home/releases/tag/v1.9.3</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/netlabs-home/releases/tag/v1.9.6</releaseNotes>
     <tags>dns-filter ad-blocker home-network parental-control pi-hole-alternative adguard-home-alternative open-source windows foss</tags>
     <summary>Free DNS filter for the home network: ads, trackers and services blocked by name</summary>
     <description>Net Labs Home is a free, open-source DNS filter for every device at home. It is the DNS filter of Net Labs, the network monitor and firewall for one PC, made into a server for the house.
