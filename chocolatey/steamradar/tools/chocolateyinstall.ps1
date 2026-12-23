@@ -2,4 +2,4 @@ $ErrorActionPreference = 'Stop'
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 Get-ChocolateyWebFile -PackageName $env:ChocolateyPackageName `
   -FileFullPath (Join-Path $toolsDir 'SteamRadar-0.9.0-portabil.exe') `
-  -Url64bit 'https://github.com/limburatorul/steamradar/releases/download/v0.9.3/SteamRadar-0.9.3-portabil.exe' -Checksum64 '1e44f6c9eb9e382a1ecd4eac93f6ce0650cbf7cfee2ecf3d938dd3c51ed8d484' -ChecksumType64 'sha256'
+  -Url64bit 'https://github.com/limburatorul/steamradar/releases/download/v0.9.4/SteamRadar-0.9.4-portabil.exe' -Checksum64 '8e368f1e100f8612ae5b7fc986d1e03d32280e65ebd4ce2dbbf797eec9806e3b' -ChecksumType64 'sha256'
