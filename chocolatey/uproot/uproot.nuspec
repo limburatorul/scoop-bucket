@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>uproot</id>
-    <version>1.0.7</version>
+    <version>1.0.11</version>
     <title>Uproot</title>
     <authors>Protagonist Labs</authors>
     <owners>protagonistlabs</owners>
@@ -13,7 +13,7 @@
     <projectSourceUrl>https://github.com/limburatorul/uproot</projectSourceUrl>
     <packageSourceUrl>https://github.com/limburatorul/scoop-bucket/tree/main/chocolatey/uproot</packageSourceUrl>
     <bugTrackerUrl>https://github.com/limburatorul/uproot/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/limburatorul/uproot/releases/tag/v1.0.7</releaseNotes>
+    <releaseNotes>https://github.com/limburatorul/uproot/releases/tag/v1.0.11</releaseNotes>
     <tags>uninstaller uninstall-programs remove-apps leftovers registry store-apps windows-11 open-source windows foss</tags>
     <summary>Free uninstaller: every app listed at once, several removed, leftovers shown.</summary>
     <description>Uproot is a free, open-source uninstaller for Windows 10 and 11.

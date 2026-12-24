@@ -28,6 +28,7 @@ APPS = [
     ('display-labs', 'display-labs', '-setup.exe', None, None),
     ('netlabs-home', 'net-labs-home', '-windows-x64-setup.exe', None, None),
     ('launchpad', 'protagonist-launchpad', '-setup.exe', None, None),
+    ('uproot', 'uproot', '-setup.exe', 'uproot', 'ProtagonistLabs.Uproot'),
 ]
 failed = []
 
